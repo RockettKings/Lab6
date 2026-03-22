@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+
+<p style="white-space: pre; font-family: monospace; font-size: 20px; border: 3px solid black; padding: 10px" id = "paragraph">
+  H T M L G K W P R Q
+  J N I B C S S X F M
+  L D T R O V A H D Y
+  Q E L W U J J A V A
+  P G E K R T A B I V
+  R U B Y Z P I X E L
+  H F S J E W Q A R K
+  C N M B S C R I P T
+</p>
+
+<label>RGB for text</label>
+<label>R: <input type="number" id="textR" value="0" min="0" max="255"></label>
+<label>G: <input type="number" id="textG" value="0" min="0" max="255"></label>
+<label>B: <input type="number" id="textB" value="0" min="0" max="255"></label>
+
+<br>
+<br>
+
+<label>RGB for Border</label>
+<label>R: <input type="number" id="borderR" value="0" min="0" max="255"></label>
+<label>G: <input type="number" id="borderG" value="0" min="0" max="255"></label>
+<label>B: <input type="number" id="borderB" value="0" min="0" max="255"></label>
+
+<br>
+<br>
+
+<label>Width of Border</label>
+<label>Width px <input type="range" id="borderWidth" min="0" max="20" value="3"></label>
+
+
+</body>
+</html>
+
+<script>
+  let textR = document.getElementById("textR");
+  let textG = document.getElementById("textG");
+  let textB = document.getElementById("textB");
+
+  let borderR = document.getElementById("borderR");
+  let borderG = document.getElementById("borderG");
+  let borderB = document.getElementById("borderB");
+
+  let borderWidth = document.getElementById("borderWidth");
+
+  let paragraph = document.getElementById("paragraph");
+
+  function updateTextColor() {
+    paragraph.style.color = "rgb(" + textR.value + "," + textG.value + "," + textB.value + ")";
+  }
+
+  function updateBorderColor() {
+    paragraph.style.borderColor = "rgb(" + borderR.value + "," + borderG.value + "," + borderB.value + ")";
+  }
+
+  function updateBorderWidth() {
+    paragraph.style.borderWidth = borderWidth.value + "px";
+  }
+
+  textR.addEventListener("input", updateTextColor);
+  textG.addEventListener("input", updateTextColor);
+  textB.addEventListener("input", updateTextColor);
+
+  borderR.addEventListener("input", updateBorderColor);
+  borderG.addEventListener("input", updateBorderColor);
+  borderB.addEventListener("input", updateBorderColor);
+
+  borderWidth.addEventListener("input", updateBorderWidth);
+</script>

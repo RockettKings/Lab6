@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resume</title>
+</head>
+<style>
+    .container{
+        display: grid;
+        grid-template-column: auto auto auto;
+        background-color: deepskyblue;
+        grid-template-areas:
+        "name    contactHeader   experienceHeader"
+        "photo   contactBody     experienceBody";
+
+        padding: 10px;
+
+        .name       { grid-area: name; }
+        .photo      { grid-area: photo; }
+        .contactHeader    { grid-area: contactHeader; }
+        .contactBody   { grid-area: contactBody; }
+        .experienceHeader { grid-area: experienceHeader; }
+        .experienceBody { grid-area: experienceBody; }
+    }
+
+    .container div {
+        background-color: white;
+        border: 1px solid black;
+        padding: 10px;
+        font-size: 30px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .container img{
+        width: 150px;
+        height: auto;
+        border-radius: 50%;
+
+    }
+
+</style>
+<body>
+<div class="container">
+    <div class="name"> Jaycob Campos </div>
+    <div class="photo"> <img src="5C9ACC1D-B4C8-4F8C-9D56-BDC98E9B71F5_1_105_c.jpeg" alt="Profile picture"> </div>
+    <div class="contactHeader"> Contact Information </div>
+    <div class="contactBody">
+        Email: j010c700@ku.edu <br>
+        Phone: 913-275-1257 <br>
+    </div>
+    <div class="experienceHeader"> Projects </div>
+    <div class="experienceBody">
+        <ul>
+            <li>Arthritic parser in C++ (<a href="https://github.com/MaddiClark/EECS-348-Term-Project" target="_blank">Link</a>)</li>
+        </ul>
+
+    </div>
+</div>
+
+<a href="https://www.youtube.com/watch?v=ALOqRjmbp4g">
+    <img src="https://img.youtube.com/vi/ALOqRjmbp4g/maxresdefault.jpg"
+         alt="Video title"
+         width="480">
+</a>
+<br>
+
+<label>1200 Elos Are Ruining My Life.</label>
+
+</body>
+</html>
